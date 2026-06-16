@@ -1,0 +1,4 @@
+requests==2.31.0
+tenacity==8.2.3
+pydantic==2.6.0
+pandas==2.2.0
